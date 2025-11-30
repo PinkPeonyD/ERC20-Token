@@ -5,6 +5,9 @@ node_modules/
 cache/
 artifacts/
 
+# OpenZeppelin upgrades files
+.openzeppelin/
+
 # TypeChain files
 typechain/
 typechain-types/
@@ -15,6 +18,7 @@ coverage.json
 
 # Hardhat Ignition default folder for deployments against a local node
 ignition/deployments/chain-31337/
+ignition/
 
 # Environment variables
 .env
@@ -41,4 +45,3 @@ yarn-error.log*
 # Build files
 dist/
 build/
-
